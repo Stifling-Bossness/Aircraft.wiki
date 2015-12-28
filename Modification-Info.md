@@ -1,0 +1,1 @@
+If you want to make any changes to this mod, you can make a branch and submit it for merging. I'll review the changes and (probably) add it to the master for release :)
