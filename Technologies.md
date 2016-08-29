@@ -1,9 +1,16 @@
-After researching "Flying", the aircraft mod begins.
+The first researches to unlock Aircraft are "Flying" and "Tanks"
 
-You'll want to start by researching Advanced Aerodynamics, from there you can unlock the aircraft themselves, and some new aircraft-only grid equipment, such as the Afterburner.
+After researching Tanks, High Explosive Cannon Shells are unlocked for research.  
+* High Explosive Cannon Shells unlock High Explosive Cannon Shells for crafting, which are extremely powerful explosive cannon shells, as the name implies. Their primary use is in the main cannon of the Flying Fortress, although they should be usable in normal and modded tanks and/or other vehicles that include a tank cannon.
 
-The grid equipment don't lead to any research themselves, but they'll be very useful in planes such as the Jet or Flying Fortress, where either fragility or speed can make them difficult to use.
+After researching Flying, Advanced Aerodynamics is required to access the rest of the technologies available.
 
-After researching the Gunship, you unlock the research for the Jet and Cargo plane, each having their own benefits and basically being specialized versions of the Gunship.
-
-Once you've researched the Gunship, the Jet, and the Cargo plane, you can unlock the ultimate BFP (Big Fucking Plane), the Flying Fortress. For now, this is where the mod ends, but keep tuned, I'll probably add more stuff to it!
+After Advanced Aerodynamics, the Gunship, Afterburner, and Aircraft Energy Shields are available for research.  
+* Afterburner unlocks the Aircraft-exclusive Afterburner (who would have guessed) that increases the speed of any aircraft you can place it in, similar to how the exoskeleton increases player speed when placed in power armor.
+* Aircraft Energy Shields unlocks the Aircraft Energy Shields (another shocker) that have a higher capacity and lower per-shield energy requirement than Energy Shield MK2, but can only be placed in aircraft.
+* Gunship unlocks the Gunship (where do I come up with this???) which is the first basic aircraft that you can build. It has medium speed, medium cargo capacity, and medium offensive capability. It has a 7x4 equipment grid.  
+After researching Gunship, Jet and Cargo Plane are unlocked for research.  
+* Jet unlocks the Jet (I'm good at this) which is a speed-focused aircraft. It has high speed, low cargo capacity, and high offensive capabilities, but is quite fragile, so Energy Shields are a requirement. It has a 7x4 equipment grid.
+* Cargo Plane unlocks the Cargo Plane, which is focused towards carrying large payloads across long distances, or across water. It has a low speed, high cargo capacity, and low offensive capabilities. It does not have an equipment grid.  
+Once the Gunship, Cargo Plane, and Jet have been researched, the Flying Fortress research is unlocked.  
+* Flying Fortress unlocks the Flying Fortress, which is designed for the complete and utter destruction of all biter-related objects. It has a medium speed, medium cargo capacity, and extreme offensive capabilities, although it is quite expensive. The main weapon of this behemoth is the Tank Cannon, which is capable of firing High Explosive Cannon Shells. Just a few of these rounds expertly placed by a Flying Fortress is capable of wiping out even the biggest of bases.
