@@ -1,1 +1,0 @@
-An unofficial continuation of the popular ([Aircraft](http://www.factorioforums.com/forum/viewtopic.php?f=93&t=14370)) mod by ([Eldwen](http://www.factorioforums.com/forum/memberlist.php?mode=viewprofile&u=8629)).
