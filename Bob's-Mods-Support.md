@@ -1,0 +1,1 @@
+I'm currently working on Bob's Mods support, but it'll work with it for now, but it'll still have vanilla recipes and such.
