@@ -2,7 +2,7 @@ Gunship:
 * 64 Electric Engines
 * 200 Steel Plates
 * 400 Iron Plates
-* 40 Advanced Circuits
+* 40 Processing Units
 * 5 Submachine Guns
 * 5 Rocket Launchers
 
