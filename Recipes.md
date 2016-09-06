@@ -2,7 +2,7 @@ Gunship:
 * 64 Electric Engines
 * 200 Steel Plates
 * 400 Iron Plates
-* 40 Processing Units
+* 40 Electronic Circuits
 * 5 Submachine Guns
 * 5 Rocket Launchers
 
@@ -17,8 +17,8 @@ Jet:
 * 256 Electric Engines (This thing goes REALLY fast)
 * 150 Steel Plates
 * 100 Iron Plates
-* 120 Advanced Circuits
-* 50 Processing Units (Navigational and Weapons computer for these speeds needs to be quick.)
+* 120 Electronic Circuits
+* 50 Advanced Circuits (Navigational and Weapons computer for these speeds needs to be quick.)
 * 50 Low Density Structure (Needs to be lightweight)
 * 3 Submachine Guns
 * 3 Rocket Launchers
@@ -28,6 +28,7 @@ Flying Fortress:
 * 800 Steel Plates
 * 2000 Iron Plates
 * 80 Advanced Circuits
+* 40 Processing Units
 * 15 Submachine Guns
 * 15 Rocket Launchers
 * 100 Explosive Cannon Shells
