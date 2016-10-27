@@ -3,7 +3,7 @@ Alternative Download Sites:
 [Factorio Forums](https://forums.factorio.com/viewtopic.php?f=120&t=18714)  
 [Nexus Mods](http://www.nexusmods.com/factorio/mods/3/?)  
 [SpaceDock](http://spacedock.info/mod/755/Aircraft)  
-[Direct 1.1.3 Dropbox](https://www.dropbox.com/s/y6t3gu04rkn64op/Aircraft_1.1.3.zip?dl=1)
+[Direct 1.1.4 Dropbox](https://www.dropbox.com/s/6ydrfs41f7zv08n/Aircraft_1.1.4.zip?dl=1)
 
 Community-built Plugins:
 
