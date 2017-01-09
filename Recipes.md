@@ -16,7 +16,6 @@ Cargo plane:
 Jet:
 * 256 Electric Engines (This thing goes REALLY fast)
 * 150 Steel Plates
-* 100 Iron Plates
 * 120 Electronic Circuits
 * 50 Advanced Circuits (Navigational and Weapons computer for these speeds needs to be quick.)
 * 50 Low Density Structure (Needs to be lightweight)
