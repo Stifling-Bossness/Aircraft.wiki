@@ -1,4 +1,5 @@
 **Bob's Mods:**
+
    The following bob's mods are needed for the compatibility to work properly:
 
    BobLibrary => 0.14.0       - I use a library command to update the recipes if other bob's mods are detected.
@@ -47,4 +48,5 @@
     * 100 Explosive Cannon Shells (Unchanged)
 
 **Electric Vehicles:**
+
     Equipment grids have been modified to accept electric vehicles equipment if it is detected. Have fun!
