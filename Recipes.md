@@ -15,22 +15,19 @@ Cargo plane:
 
 Jet:
 * 256 Electric Engines (This thing goes REALLY fast)
-* 150 Steel Plates
 * 120 Electronic Circuits
 * 50 Advanced Circuits (Navigational and Weapons computer for these speeds needs to be quick.)
-* 50 Low Density Structure (Needs to be lightweight)
+* 200 Low Density Structure (Needs to be lightweight)
 * 3 Submachine Guns
 * 3 Rocket Launchers
 
 Flying Fortress:
 * 100 Electric Engines (Maybe a little too low?)
-* 800 Steel Plates
-* 2000 Iron Plates
+* 2000 Steel Plates
 * 80 Advanced Circuits
 * 40 Processing Units
 * 15 Submachine Guns
 * 15 Rocket Launchers
-* 100 Explosive Cannon Shells
 
 High-Explosive Cannon Shell:
 * 10 Explosive Cannon Shells
