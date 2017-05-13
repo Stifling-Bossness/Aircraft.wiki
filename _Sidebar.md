@@ -1,7 +1,7 @@
 Alternative Download Sites:
 
 [Factorio Forums](https://forums.factorio.com/viewtopic.php?f=120&t=18714)   
-[Direct 1.3.3 Dropbox](https://www.dropbox.com/s/l1zbah0djpyofdf/Aircraft_1.3.3.zip?dl=1)
+[Direct 1.3.4 Dropbox](https://www.dropbox.com/s/qah2yti152u1xo4/Aircraft_1.3.4.zip?dl=1)
 
 Community-built Plugins:
 
