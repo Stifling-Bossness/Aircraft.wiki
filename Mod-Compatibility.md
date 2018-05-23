@@ -15,4 +15,4 @@ Bob's Mods:
 
 Electric Vehicles:
 
-    Equipment grids have been modified to accept electric vehicles equipment if it is detected. Have fun!
+   Equipment grids have been modified to accept electric vehicles equipment if it is detected. Have fun!
