@@ -6,7 +6,7 @@
 **Community-built Plugins:**
 
 [Liftoff!](https://forums.factorio.com/viewtopic.php?f=94&t=31563)  
-[Liftoff Enchanced!](https://mods.factorio.com/mod/LiftoffEnhanced)
+[Liftoff Enhanced!](https://mods.factorio.com/mod/LiftoffEnhanced)
 
 **Especially-Compatible Mods:**
 
