@@ -11,6 +11,6 @@
 **Especially-Compatible Mods:**
 
 [Bob's Mods](https://forums.factorio.com/viewforum.php?f=51)  
-[Electric Vehicles](https://mods.factorio.com/mods/mknejp/electric-vehicles)
-[Raven](https://mods.factorio.com/mod/Raven)
-[Helicopters](https://mods.factorio.com/mod/Helicopters)
+[Electric Vehicles](https://mods.factorio.com/mods/mknejp/electric-vehicles)  
+[Raven](https://mods.factorio.com/mod/Raven)  
+[Helicopters](https://mods.factorio.com/mod/Helicopters)  
