@@ -1,7 +1,6 @@
 **Alternative Download Sites:**
 
 [Factorio Forums](https://forums.factorio.com/viewtopic.php?f=120&t=18714)   
-[Direct 1.4.14 Dropbox](https://www.dropbox.com/s/g74h2rbwpittxwr/Aircraft_1.4.14.zip?dl=1)
 
 **Community-built Plugins:**
 
