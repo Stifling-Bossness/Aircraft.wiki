@@ -2,12 +2,7 @@
 
 [Factorio Forums](https://forums.factorio.com/viewtopic.php?f=120&t=18714)   
 
-**Community-built Plugins:**
-
-[Liftoff!](https://forums.factorio.com/viewtopic.php?f=94&t=31563)  
-[Liftoff Enhanced!](https://mods.factorio.com/mod/LiftoffEnhanced)
-
-**Especially-Compatible Mods:**
+**Patched Compatibility Mods:**
 
 [Bob's Mods](https://forums.factorio.com/viewforum.php?f=51)  
 [Electric Vehicles](https://mods.factorio.com/mods/mknejp/electric-vehicles)  
